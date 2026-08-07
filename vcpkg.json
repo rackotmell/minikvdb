@@ -1,0 +1,18 @@
+{
+    "name": "minikvdb",
+    "version-string": "0.1.0",
+    "dependencies": [
+        "boost-algorithm",
+        "boost-asio",
+        "boost-variant",
+        "boost-filesystem",
+        "boost-multi-index",
+        "boost-chrono",
+        "boost-optional",
+        "boost-program-options",
+        "boost-system",
+        "boost-thread",
+        "boost-serialization",
+        "boost-tokenizer"
+    ]
+}
